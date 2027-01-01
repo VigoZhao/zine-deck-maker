@@ -63,7 +63,7 @@ zine-deck-maker/
 Clone into your Codex skills directory:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/zine-deck-maker.git ~/.codex/skills/zine-deck-maker
+git clone https://github.com/VigoZhao/zine-deck-maker.git ~/.codex/skills/zine-deck-maker
 ```
 
 Restart Codex or start a new session, then use:
