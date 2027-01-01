@@ -11,7 +11,7 @@
 
 ## Example Deck
 
-One request, seven pages. The topic was "AI 音乐厂牌" (AI music label), with Chinese copy in 16:9.
+Seven pages on the topic "AI 音乐厂牌" (AI music label), with Chinese copy in 16:9.
 
 ![Seven-page example deck about an AI music label](examples/ai-music-label-content-first-preview.jpg)
 
@@ -37,7 +37,7 @@ Restart Codex or start a new session, then use:
 
 ### Claude Code
 
-Clone this repository, open it in a terminal, then copy the adapter into your project:
+Clone this repository, then run this in its root folder:
 
 ```bash
 mkdir -p .claude/agents .claude/commands
